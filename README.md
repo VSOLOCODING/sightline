@@ -1,5 +1,7 @@
 # Sightline
 
+Youtube video for help : https://www.youtube.com/watch?v=qD2FDiKuA3M
+---
 **An offline video eye tracker by ezcool entites.**
 
 Sightline analyzes faces and eye movement in uploaded videos. Choose a section, select a person, and explore estimated gaze direction with adjustable overlays. The app runs locally in your browser.
